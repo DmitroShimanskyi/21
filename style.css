@@ -1,0 +1,42 @@
+body{
+    text-align: center;
+}
+
+
+
+
+#text1{
+    text-transform: capitalize;
+}
+
+#text2{
+    text-transform: uppercase ;
+}
+
+#text3{
+    text-transform: lowercase;
+}
+
+#all{
+    border-radius: 5%;
+    margin: auto;
+    background-color: aquamarine;
+    margin-top: 10vh;
+    width: 10%;
+    height: auto;
+    padding: 5%;
+    opacity: 90%;
+    border: 5px ,solid;
+    border-color:blanchedalmond ;
+}
+
+
+
+#all:hover{
+    scale: 1.1;
+   background-color: blanchedalmond;
+   border-color:aquamarine ;
+   text-decoration-line: underline;
+   
+   
+}
